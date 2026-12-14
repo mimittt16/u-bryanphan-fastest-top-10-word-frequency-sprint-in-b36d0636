@@ -1,4 +1,5 @@
-// Twin-table top-10 word frequency: single byte scan, open-addressing hash table
+// Twin-table top-10 word frequency (revised after timing the practice
+// test): single byte scan, open-addressing hash table
 // over typed arrays (no per-word string allocation), then rank distinct.
 const fs=require('fs');
 const name=fs.readdirSync('/input')[0];
